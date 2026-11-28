@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ورود کاربران | POUYA TOGO</title>
+<meta name="theme-color" content="#071426">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Tahoma,Arial,sans-serif;background:#071426;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+a{text-decoration:none;color:inherit}
+.login-container{width:100%;max-width:1050px;min-height:600px;display:grid;grid-template-columns:1fr 1fr;background:#0d1b30;border:1px solid #d8ad4e;border-radius:22px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.brand-panel{background:linear-gradient(145deg,#123c72,#071426);padding:55px 40px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.brand-logo{font-size:65px;font-weight:bold;color:#e5bd61;margin-bottom:15px}
+.brand-name{font-size:36px;letter-spacing:3px;margin-bottom:15px}.brand-name span{color:#e5bd61}
+.brand-panel h2{color:#e5bd61;font-size:22px;margin-bottom:20px}.brand-panel p{color:#cbd5e1;line-height:2}
+.features{margin-top:35px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.feature{border:1px solid rgba(229,189,97,.3);padding:12px;border-radius:10px;color:#e5bd61;font-size:13px}
+.login-panel{padding:55px 45px;display:flex;flex-direction:column;justify-content:center}
+.user-icon{width:75px;height:75px;margin:0 auto 20px;border:2px solid #e5bd61;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:35px;color:#e5bd61}
+.login-panel h1{text-align:center;font-size:28px;margin-bottom:12px}
+.subtitle{text-align:center;color:#9caec5;margin-bottom:35px}
+.form-group{margin-bottom:20px}.form-group label{display:block;margin-bottom:10px;color:#dce5f1}
+.form-group input{width:100%;padding:16px;background:#14253c;border:1px solid #40536c;border-radius:10px;color:white;font-size:16px;outline:none;transition:.3s}
+.form-group input:focus{border-color:#e5bd61;box-shadow:0 0 0 3px rgba(229,189,97,.1)}
+.password-wrapper{position:relative}.password-wrapper input{padding-left:65px}
+.show-password{position:absolute;left:12px;top:50%;transform:translateY(-50%);background:none;border:none;color:#e5bd61;cursor:pointer;font-family:Tahoma}
+.form-options{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:15px 0 25px;font-size:13px}
+.remember{display:flex;align-items:center;gap:7px}.form-options a{color:#e5bd61}
+.login-button{width:100%;padding:16px;background:linear-gradient(90deg,#e5bd61,#c9942e);color:#071426;border:none;border-radius:10px;font-size:18px;font-weight:bold;cursor:pointer;transition:.3s}
+.login-button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(229,189,97,.2)}
+.register{text-align:center;margin-top:25px;color:#9caec5;font-size:14px}.register a{color:#e5bd61;font-weight:bold}
+.back-home{text-align:center;margin-top:25px}.back-home a{color:#9caec5}.back-home a:hover{color:#e5bd61}
+.footer{text-align:center;color:#71839b;font-size:12px;margin-top:35px}
+@media(max-width:750px){.login-container{grid-template-columns:1fr}.brand-panel{padding:35px 20px}.brand-logo{font-size:45px}.brand-name{font-size:28px}.login-panel{padding:35px 25px}}
+@media(max-width:400px){.form-options{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="login-container">
+<section class="brand-panel">
+<div class="brand-logo">P</div>
+<div class="brand-name">POUYA <span>TOGO</span></div>
+<h2>شرکت خدماتی و تجارتی</h2>
+<p>راه‌حل‌های هوشمند برای مدیریت بهتر، توسعه تجارت و موفقیت شما.</p>
+<div class="features">
+<div class="feature">🔒 امنیت</div>
+<div class="feature">📊 مدیریت</div>
+<div class="feature">🤝 خدمات حرفه‌ای</div>
+</div>
+</section>
+
+<section class="login-panel">
+<div class="user-icon">👤</div>
+<h1>ورود به حساب کاربری</h1>
+<p class="subtitle">لطفاً اطلاعات خود را وارد کنید</p>
+
+<form id="loginForm">
+<div class="form-group">
+<label for="username">نام کاربری یا ایمیل</label>
+<input type="text" id="username" name="username" placeholder="نام کاربری خود را وارد کنید" autocomplete="username" required>
+</div>
+<div class="form-group">
+<label for="password">رمز عبور</label>
+<div class="password-wrapper">
+<input type="password" id="password" name="password" placeholder="رمز عبور خود را وارد کنید" autocomplete="current-password" required>
+<button type="button" class="show-password" id="togglePassword">نمایش</button>
+</div>
+</div>
+<div class="form-options">
+<label class="remember"><input type="checkbox" id="remember"> مرا به خاطر بسپار</label>
+<a href="#" id="forgotPassword">رمز عبور را فراموش کرده‌اید؟</a>
+</div>
+<button type="submit" class="login-button">ورود به حساب</button>
+</form>
+
+<div class="register">حساب ندارید؟ <a href="#" id="registerLink">ثبت‌نام کاربر جدید</a></div>
+<div class="back-home"><a href="index.html">← بازگشت به صفحه اصلی</a></div>
+<div class="footer">© <span id="year"></span> POUYA TOGO | تمامی حقوق محفوظ است</div>
+</section>
+</div>
+
+<script>
+const passwordInput=document.getElementById("password");
+document.getElementById("togglePassword").addEventListener("click",function(){
+  const isHidden=passwordInput.type==="password";
+  passwordInput.type=isHidden?"text":"password";
+  this.textContent=isHidden?"مخفی":"نمایش";
+});
+document.getElementById("loginForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const username=document.getElementById("username").value.trim();
+  alert("سلام "+username+"؛ ظاهر فرم آماده است، اما ورود واقعی هنوز به سیستم احراز هویت و سرور وصل نشده است.");
+});
+document.getElementById("forgotPassword").addEventListener("click",function(e){
+  e.preventDefault();
+  alert("برای بازیابی رمز عبور، لطفاً با مدیر سایت تماس بگیرید.");
+});
+document.getElementById("registerLink").addEventListener("click",function(e){
+  e.preventDefault();
+  alert("صفحه ثبت‌نام در مرحله بعد ساخته می‌شود.");
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
